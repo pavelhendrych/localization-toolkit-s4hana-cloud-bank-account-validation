@@ -54,7 +54,7 @@ In case you have issues with this sample, you can:
 
 ## Changes
 
-| Date | Description |
+| Date &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description |
 |------|-------------|
 | 20 Dec, 2026 | Updated the download URL for the VAT Payers file following a government announcement of its relocation. |
 
