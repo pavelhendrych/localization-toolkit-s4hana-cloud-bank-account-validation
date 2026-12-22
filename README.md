@@ -51,6 +51,13 @@ In case you have issues with this sample, you can:
 * Post questions directly to our [SAP Community](https://answers.sap.com/questions/ask.html?primaryTagId=9af4d745-1754-4882-b057-f8f904c0a5f8).
 * Report an incident on [SAP Support Portal](https://support.sap.com/en/index.html), under the FI-LOC-OVF component
 
+
+## Changes
+
+| Date | Description |
+|------|-------------|
+| 20 Dec, 2026 | Updated the download URL for the VAT Payers file following a government announcement of its relocation. |
+
 ## License
 Copyright © 2020 SAP SE or an SAP affiliate company. All rights reserved. This project is licensed under the Apache Software License, version 2.0 except as noted otherwise in the [LICENSE](LICENSES/Apache-2.0.txt) file.
 
